@@ -40,10 +40,4 @@ A business management platform for inventory and customer management.
 
 HTML • CSS • JavaScript • React.js • Node.js • Express.js • MongoDB • MySQL • Git • GitHub • Bootstrap • Tailwind CSS • Postman • C++ • Next.js
 
-## 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=yourusername\&show_icons=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=yourusername\&layout=compact)
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=yourusername)
