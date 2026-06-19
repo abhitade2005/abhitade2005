@@ -6,7 +6,7 @@
 
 🌱 I’m currently learning **Next.js, System Design, and Advanced DSA**
 
-👨‍💻 All of my projects are available at: https://github.com/yourusername
+👨‍💻 All of my projects are available at: https://github.com/abhitade2005
 
 💬 Ask me about **DSA, JavaScript, React.js, Node.js, Express.js, MongoDB**
 
